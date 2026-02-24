@@ -1,0 +1,13 @@
+{
+  "name": "rest-gateway-1771925549-4",
+  "version": "1.0.0",
+  "description": "Professional library for modern development",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint src"
+  },
+  "author": "markcan369",
+  "license": "MIT"
+}
